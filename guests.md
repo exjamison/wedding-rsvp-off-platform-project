@@ -15,3 +15,4 @@
 | Julian            | 3             |
 | Maxibon           | 5 	          |
 eric | 2
+erik | 2
